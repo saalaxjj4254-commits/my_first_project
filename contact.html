@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova Solutions | Contact</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><h2>TechNova <span>Solutions</span></h2></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Our Gallery</a></li>
+                <li><a href="contact.html" class="active">Contact Us</a></li>
+                <li><a href="about.html">About Team</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h2>Service Inquiry & Booking Form</h2>
+            <form action="#" method="POST" class="project-form">
+                <fieldset>
+                    <legend>Client & Account Details</legend>
+                    
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter full name" required minlength="4">
+
+                    <label for="email">Business Email:</label>
+                    <input type="email" id="email" name="email" placeholder="example@company.com" required>
+
+                    <label for="password">Project Pin (Security Password):</label>
+                    <input type="password" id="password" name="password" placeholder="Create a project security pin" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Project Specifications</legend>
+                    
+                    <label for="service-type">Required IT Service:</label>
+                    <select id="service-type" name="service_type">
+                        <option value="web-dev">Web Design & Development</option>
+                        <option value="cyber">Cybersecurity Audit</option>
+                        <option value="cloud">Cloud Hosting Services</option>
+                    </select>
+
+                    <label>Preferred Contact Method:</label>
+                    <div class="radio-group">
+                        <input type="radio" id="contact-email" name="preferred_contact" value="email" checked>
+                        <label for="contact-email">Email</label>
+                        <input type="radio" id="contact-phone" name="preferred_contact" value="phone">
+                        <label for="contact-phone">Phone Call</label>
+                    </div>
+
+                    <label>Extra Requirements:</label>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="seo" name="extras" value="seo">
+                        <label for="seo">Include Advanced SEO</label>
+                        <input type="checkbox" id="support" name="extras" value="support">
+                        <label for="support">24/7 Premium Maintenance</label>
+                    </div>
+
+                    <label for="details">Project Description / Details:</label>
+                    <textarea id="details" name="details" rows="5" placeholder="Tell us more about your project goals..." required></textarea>
+                </fieldset>
+
+                <button type="submit" class="btn">Submit Request</button>
+            </form>
+        </section>
+    </main>
+
+    <footer><p>&copy; 2026 TechNova Solutions. All Rights Reserved.</p></footer>
+</body>
+</html>
